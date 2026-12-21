@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello everyone 👋
 
 As an economics graduate I am highly motivated to grapple with complex issues, understand them, analyze the results using Python and SQL, create forecasts, and thus summarize, visualize, and explain decision-making processes in actionable reports. When working independently, I am consistently goal-oriented and responsible, and when working in a team, I am sociable and open to different viewpoints and perspectives. I am diligent in my work and enjoy pushing myself outside my comfort zone. I am resilient under stress and time pressure because I always prioritize important tasks and plan events promptly. This is why I love challenges. I am fascinated by every detail in the complex world of data analysis. This stems from my natural curiosity and adventurousness; I like to think outside the box and recognize interdisciplinary connections. 
 
